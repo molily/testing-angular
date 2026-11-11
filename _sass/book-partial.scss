@@ -458,30 +458,11 @@ pre {
   font-size: $font-size-small;
 }
 
-/* Placeholder with the right aspect ratio
-to prevent layout shifts */
-#cover-image-flying-probe-container {
-  position: relative;
+#cover-image-flying-probe {
   display: block;
   margin: auto;
-  padding-top: math.percentage(math.div(504, 800));
-  max-width: 800px;
-}
-
-#cover-image-flying-probe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-
-@supports (aspect-ratio: 800 / 504) {
-  #cover-image-flying-probe-container {
-    padding-top: 0;
-    aspect-ratio: 800 / 504;
-  }
+  aspect-ratio: 800 / 504;
+  max-width: min(800px, 100%);
 }
 
 /**
